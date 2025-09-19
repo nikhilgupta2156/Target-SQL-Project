@@ -16,7 +16,7 @@ By wrangling and analyzing eight linked CSV tables via advanced SQL, it uncovers
 </ul>
 <h2> Tools & Skills used:</h2>
 <ul>
-  <li> <strong>SQL Querying (MySQL)</strong> – SELECT, JOIN (INNER, LEFT), GROUP BY, HAVING, WHERE, ORDER BY</li>
+  <li> <strong>SQL Querying (BigQuery)</strong> – SELECT, JOIN (INNER, LEFT), GROUP BY, HAVING, WHERE, ORDER BY</li>
   <li> <strong>Aggregate Functions</strong> – SUM, AVG, COUNT, MIN, MAX, ROUND</li>
   <li> <strong>Conditional Logic</strong> – CASE statements for categorical groupings</li>
   <li> <strong>Complex Joins</strong> – Combining multiple tables such as orders, customers, payments, products, and geolocations</li>
@@ -65,4 +65,9 @@ delivery bottlenecks, and segment-wise recommendations.
 <p>
 This project advanced my expertise in <strong>retail business analytics, SQL-driven insights, and operational strategy</strong>,
 bridging complex data into actionable recommendations for scalable, data-driven decision making.
+</p>
+
+<p>
+BIGQUERY LINK: 
+https://console.cloud.google.com/bigquery?sq=327530512339:ce0dbfc11c0b4f0395d982df45b709f6
 </p>
